@@ -28,7 +28,14 @@ a. Create CS5560<your name>LabSubmission repository in remote Github.Clone it to
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/cloneRepo.JPG)
 
 b. In the repository push your projects (scala and python) into Lab Submission1 folder
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/commitsource.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/commit%20code.JPG)
+
 c. Write a brief report on your submission using Wiki Page.
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/wiki%20Page.JPG)
 
 ## TASK 4: Create ZenHub Tool Account.
 a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 

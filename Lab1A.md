@@ -39,5 +39,17 @@ c. Write a brief report on your submission using Wiki Page.
 
 ## TASK 4: Create ZenHub Tool Account.
 a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/board.JPG)
+
 b. Add some useful information about your project from analytics graph to Wiki Page.
+
+**Analytical Graph**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/BurndownChartInformationRetrieval.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/BurndownChartInformationEctraction.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/burndownChartKnowledgeGraph.JPG)
+
 

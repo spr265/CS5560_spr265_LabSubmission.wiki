@@ -35,7 +35,7 @@ Step 3: Determing the sentiment for text file.
 
 **For the above text file the sentiment analysis is negative.**
 
-##TASK 3: Create a simple question answering system as an extension of the dataset and tasks done in 2.
+## TASK 3: Create a simple question answering system as an extension of the dataset and tasks done in 2.
 
 Step 1: Displaying the Named Entity recognized through the NLP algorithm.
 

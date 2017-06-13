@@ -8,7 +8,10 @@ In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your pr
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/ScalaProject.JPG)
 
+**Adding Library to write in a file using scala io**
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/ScalaSrc.JPG)
 
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/ScalaSrcOutput.JPG)
 
 
 ## TASK 2:Create a Python projectIn PyCharm using Python. 
@@ -51,5 +54,8 @@ b. Add some useful information about your project from analytics graph to Wiki P
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/BurndownChartInformationEctraction.JPG)
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/burndownChartKnowledgeGraph.JPG)
+
+**Three Milestones with each two issues are created for the Project**
+The main tasks for the project are created as milestone. It is assumed that the project starts from the current date and end by July 19th.
 
 

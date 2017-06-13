@@ -16,7 +16,7 @@ In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your pr
 
 ## TASK 2:Create a Python projectIn PyCharm using Python. 
 
-** Creating a python project with math library:
+** Creating a python project with math library:**
 
 Add any library to Python Interpreter and use it in your project.
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1A/Documentation/pythonProject.JPG)

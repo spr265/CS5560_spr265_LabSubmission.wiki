@@ -1,6 +1,6 @@
 #                                                          Lab 1B
 
-##TASK 1: Generate the following NLP tasks for the following sentence manually Input:
+## TASK 1: Generate the following NLP tasks for the following sentence manually Input:
 
 
 a. The dog saw John in the park.
@@ -11,7 +11,7 @@ b. The little bear saw the fine fat trout in the rocky brook.
 
 Coreference resolution is the task of finding all expressions that refer to the same entity in a text. Here in the above two sentences we could not find any of the coreference resolution.
 
-##TASK 2: Create a NLP project for the following tasks using CoreNLPInput: Choose Dataset from the sheets
+## TASK 2: Create a NLP project for the following tasks using CoreNLPInput: Choose Dataset from the sheets
 NLP Tasks:
 a. Part-of-speech (POS) tagger b. Named entity recognizer (NER) c. Co-reference resolution system d. Sentiment Analysis
 

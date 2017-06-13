@@ -47,4 +47,4 @@ Step 2:Input the question from user to display the answer.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1B/Documentation/Q%26A1.JPG)
 
-![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1B/Documentation/Q%26A12.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab1B/Documentation/Q%26A2.JPG)

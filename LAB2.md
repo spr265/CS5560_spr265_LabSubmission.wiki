@@ -47,3 +47,36 @@ Check Tutorial 2B ppt)
 ii. For Step III, Part 2 Processing Dataset: Use the spark’s transformation and actions
 to call the coreNLP function.
 Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
+
+## Transactions :
+
+**1. Union :**	Return a new dataset that contains the union of the elements in the source dataset and the argument.
+
+**2. Intersection :** Return a new RDD that contains the intersection of elements in the source dataset and the argument.
+
+**3. Distinct :** 	Return a new dataset that contains the distinct elements of the source dataset.
+
+## Actions :
+
+**1. saveAsTextFile :** Write the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
+**2. count:** Return the number of elements in the dataset.
+
+**Step 1:** Reading data from text file DataSet.
+![]()
+
+**Step 2:** Below Transaction and actions are used in the program.
+
+## Transactions :
+
+**1. Union :**	Return a new dataset that contains the union of the elements in the source dataset and the argument.
+
+**2. Intersection :** Return a new RDD that contains the intersection of elements in the source dataset and the argument.
+
+**3. Distinct :** 	Return a new dataset that contains the distinct elements of the source dataset.
+
+## Actions :
+
+**1. saveAsTextFile :** Write the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
+**2. count:** Return the number of elements in the dataset.
+
+**Step 3:** 

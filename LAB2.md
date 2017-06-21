@@ -64,6 +64,7 @@ ii. For Step III, Part 2 Processing Dataset: Use the spark’s transformation an
 to call the coreNLP function.
 Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
 
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/3process.JPG)
 
 **Step 1:** Reading data from text file DataSet.
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/readingData.JPG)

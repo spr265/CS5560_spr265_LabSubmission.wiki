@@ -34,6 +34,22 @@ the data similar wordcount diagram as shown below)
 ## TASK 2: Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
 .a. Write a function F in Java using CoreNLP to extract Lemmatized Words b. Call the function F from a Spark Transformation function c. Use 1 (c) diagram to guide the rest of the task.
 
+**Code:**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/Code.JPG)
+
+**Output:**
+
+**Lemmatization of File**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/lemmatizedWords.JPG)
+
+**Group By Starting letter of alphabet**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/Output1.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/Output2.JPG)
+
 ## TASK 3: Create a simple question answering system as an extension of the dataset and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two
 Spark Transformations and two Spark Actions.
 
@@ -48,21 +64,9 @@ ii. For Step III, Part 2 Processing Dataset: Use the spark’s transformation an
 to call the coreNLP function.
 Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
 
-## Transactions :
-
-**1. Union :**	Return a new dataset that contains the union of the elements in the source dataset and the argument.
-
-**2. Intersection :** Return a new RDD that contains the intersection of elements in the source dataset and the argument.
-
-**3. Distinct :** 	Return a new dataset that contains the distinct elements of the source dataset.
-
-## Actions :
-
-**1. saveAsTextFile :** Write the elements of the dataset as a text file (or set of text files) in a given directory in the local filesystem, HDFS or any other Hadoop-supported file system. Spark will call toString on each element to convert it to a line of text in the file.
-**2. count:** Return the number of elements in the dataset.
 
 **Step 1:** Reading data from text file DataSet.
-![]()
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/readingData.JPG)
 
 **Step 2:** Below Transaction and actions are used in the program.
 
@@ -80,3 +84,16 @@ Draw a process diagram for spark methods used (similar to the word count diagram
 **2. count:** Return the number of elements in the dataset.
 
 **Step 3:** 
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/NERCode.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/Union.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/distinctWords.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/intersection.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/QAOutput1.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab2/documentation/screenshots/QAOutput2.JPG)
+

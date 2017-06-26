@@ -161,5 +161,18 @@ c.Try with NGrams##
 
 Compare the results from (a) , (b) and (c) 
 
+**For proper comparision, here I am considering simple dataset**
+Doc1: KDM is mainly about text data management.
+Doc2: KDM is very intresting subject.
+Doc3: KDM is very useful.
+
+**Step 1**: 
+
+**Step2**: Words that can me lemmatized in the above dataset are:
+
+mainly -> main
+intresting -> intrest
+
+
 ## TASK 3 : Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
 a.Use the Question Type(https://en.wikipedia.org/wiki/Interrogative_word).Suggestions are When, Who, What. Also try your questions with Google Search engine (https://google.com) or the Yahoo AnswerDemo (https://answers.yahoo.com/). See additional details based Tutorial 3 PPTb.Q&A System

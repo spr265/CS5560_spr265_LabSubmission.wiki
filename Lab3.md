@@ -161,10 +161,6 @@ c.Try with NGrams##
 
 Compare the results from (a) , (b) and (c) 
 
-**For proper comparision, here I am considering simple dataset**
-Doc1: KDM is mainly about text data management.
-Doc2: KDM is very intresting subject.
-Doc3: KDM is very useful.
 
 **Step 1**: 
 

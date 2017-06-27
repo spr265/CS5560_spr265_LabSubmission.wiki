@@ -211,6 +211,15 @@ rocky brook.
 (the,1.067840630001356)
 
 
+**MAP REDUCE DIAGRAMS**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/KIC%20Image%200002.jpg)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/KIC%20Image%200004.jpg)
+
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/KIC%20Image%200003.jpg)
+
 ## TASK 2 : Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 
 a.Try without NLP
@@ -221,6 +230,9 @@ c.Try with NGrams##
 
 Compare the results from (a) , (b) and (c) 
 
+**Compared Output**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/KIC%20Image%200001.jpg)
 
 **Step 1**: Generating the TF-IDF , TF-IDF Lemma and N-gram output to be given as input for word2vec
 

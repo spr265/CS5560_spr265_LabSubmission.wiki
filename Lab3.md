@@ -97,59 +97,119 @@ c.Find out the top TF-IDF words for the n-gram based input.
 (dog,0.5108256237659907)
 
 (in,0.22314355131420976)
+
 (the,0.0)
+
 (.,0.0)
 
 
 **N - Gram Input**
+ The
 
-(f,1.0216512475319814)
+The dog
 
-(l,1.0216512475319814)
+dog saw
 
-(d,1.0216512475319814)
+saw John
 
-(b,1.0216512475319814)
+John in
 
-(p,0.9162907318741551)
+in the
 
-(u,0.5108256237659907)
+the park.The
 
-(J,0.5108256237659907)
+park.The little
 
-(y,0.5108256237659907)
+little bear
 
-(w,0.5108256237659907)
+bear saw
 
-(g,0.44628710262841953)
+saw the
 
-(k,0.44628710262841953)
+the fine
 
-(c,0.22314355131420976)
+fine fat
 
-(s,0.0)
+fat trout
 
-(e,0.0)
+trout in
 
-(h,0.0)
+in the
 
-(a,0.0)
+the rocky
 
-(t,0.0)
+rocky brook.The
 
-(n,0.0)
+brook.The dog
 
-(T,0.0)
+dog started
 
-(o,0.0)
+started chasing
 
-(i,0.0)
+chasing John.The
 
-(r,0.0)
+John.The little
 
-(,0.0)
+little bear
 
-(.,0.0)
+bear caught
+
+caught a
+
+a fish
+
+fish in
+
+in the
+
+the rocky
+
+rocky brook.
+
+**TF - IDF for Ngram**
+
+(brook,2.772588722239781)
+
+(.,2.772588722239781)
+
+(brook.the,2.367123614131617)
+
+(start,2.367123614131617)
+
+(chase,2.367123614131617)
+
+(John.The,2.367123614131617)
+
+(fat,2.367123614131617)
+
+(catch,2.367123614131617)
+
+(fine,2.367123614131617)
+
+(fish,2.367123614131617)
+
+(a,2.367123614131617)
+
+(John,2.367123614131617)
+
+(trout,2.367123614131617)
+
+(park.the,2.367123614131617)
+
+(little,1.8562979903656263)
+
+(rocky,1.8562979903656263)
+
+(bear,1.8562979903656263)
+
+(dog,1.8562979903656263)
+
+(see,1.8562979903656263)
+
+(in,1.519825753744413)
+
+(the,1.067840630001356)
+
 
 ## TASK 2 : Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 

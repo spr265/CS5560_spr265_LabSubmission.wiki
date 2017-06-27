@@ -1,6 +1,6 @@
 # LAB3
 
-## TASk 1: Generate theoutput (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
+## TASK 1: Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
 
 Input:
 
@@ -162,13 +162,45 @@ c.Try with NGrams##
 Compare the results from (a) , (b) and (c) 
 
 
-**Step 1**: 
+**Step 1**: Generating the TF-IDF , TF-IDF Lemma and N-gram output to be given as input for word2vec
 
-**Step2**: Words that can me lemmatized in the above dataset are:
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/Tf-IDf_Code.JPG)
 
-mainly -> main
-intresting -> intrest
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/TF-IDF_Lemma.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/w2vec_Code.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/N-gramOutput.JPG)
+
+**Step2**: Word to vector
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/w2vLemmaOutput.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/w2vOutput.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/N-gramW2v.JPG)
+
+### Compaing Results:
 
 
 ## TASK 3 : Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
 a.Use the Question Type(https://en.wikipedia.org/wiki/Interrogative_word).Suggestions are When, Who, What. Also try your questions with Google Search engine (https://google.com) or the Yahoo AnswerDemo (https://answers.yahoo.com/). See additional details based Tutorial 3 PPTb.Q&A System
+
+**Proces**: Here for the question answer system, we are making use of the extracted output from spark TF-TDF, N-gram approach.
+**TF-IDF Use**: TF is used to generate the term frquency words in the text. This information can be used for answering the general questions. TF-IDF can also be used for Topic Discovery.
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/QAHighFrequency.JPG)
+
+**N-gram**: n-gram is a contiguous sequence of n items from a given sequence of text. The analyzed process can help in answering question with the available sequence.
+
+![]("https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/N-gramFileOutput.JPG")
+
+**Question Answer Code designed**:
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/QACode.JPG)
+
+**Question Answering system output**:
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/Q1Output.JPG)
+\n
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab3/documentation/Q2Output.JPG)

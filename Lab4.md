@@ -1,5 +1,13 @@
 # **LAB 4**
 
+Sujitha Puthana
+
+Class Id - 24
+
+Dataset Domain - News
+
+Dataset - Japan earthquake
+
 ## TASK 1: Write a simple spark program to read a dataset and do the following tasks
 
 a.Extract Triplets using OpenIE

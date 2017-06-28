@@ -1,12 +1,12 @@
 # **LAB 4**
 
-Sujitha Puthana
+                                                                                                 Sujitha Puthana
 
-Class Id - 24
+                                                                                                Class Id - 24
 
-Dataset Domain - News
+                                                                                               Dataset Domain - News
 
-Dataset - Japan earthquake
+                                                                                              Dataset - Japan earthquake
 
 ## TASK 1: Write a simple spark program to read a dataset and do the following tasks
 

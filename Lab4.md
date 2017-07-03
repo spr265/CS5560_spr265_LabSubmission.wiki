@@ -26,6 +26,20 @@ iii.Data=>NLP=>StopWord=>LDA
 
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
+**Extracting Tripletes using Open IE**
+
+![]()
+
+**Using the FileWriter to save the triplet output generated**
+
+![]()
+
+**Extracting Synonyms  for "eathquake"**
+![]()
+
+**Extracting Synonyms for "power"**
+![]()
+
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 
 a.Use OpenIE for triplet extraction 

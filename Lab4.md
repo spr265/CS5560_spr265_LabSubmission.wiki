@@ -28,17 +28,17 @@ iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
 **Extracting Tripletes using Open IE**
 
-![]()
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1a-code.JPG)
 
 **Using the FileWriter to save the triplet output generated**
 
-![]()
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1a-output.JPG)
 
 **Extracting Synonyms  for "eathquake"**
-![]()
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1c-output1.JPG)
 
 **Extracting Synonyms for "power"**
-![]()
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1c-output2.JPG)
 
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 

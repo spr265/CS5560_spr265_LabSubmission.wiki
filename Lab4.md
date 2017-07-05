@@ -71,11 +71,13 @@ iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
 4. With TF-IDF, we can extract the terme frequncy of the word with weight.
 
-**LDA after TF-IDF: Earthquake - 0.68
+**LDA after TF-IDF:**
 
-tremendous - 0.68
+**Earthquake - 0.68**
 
-damage - 0.34
+**tremendous - 0.68**
+
+**damage - 0.34**
 
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 
@@ -121,7 +123,7 @@ Answer is: electrical exciting galvanic galvanising galvanizing tense
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/wordNetOutput.JPG)
 
--> LDA -  latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.
+### LDA -  latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.
 
 **Example Q&A**:
 

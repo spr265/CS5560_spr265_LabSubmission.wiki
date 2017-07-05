@@ -50,8 +50,15 @@ iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
 **LDA topics generated are saved in text file**
 
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/NLPOutput.JPG)
+
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1dLDA.JPG)
 
+**Compared Summary Points**
+1. LDA is used for topic discovery.
+2. With NLP the main content of the data is extracted.
+3. Stop Word helps in removing the words lie "a, the, is...etc".
+4. With TF-IDF, we can extract the terme frequncy of the word with weight.
 
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 
@@ -67,7 +74,7 @@ d.Use the Question Type(https://en.wikipedia.org/wiki/Interrogative_word).Sugges
 
 e.Q&A System
 
-###Open Information Extraction is used for extracting the RDD tripletes i.e., subject, object predicate.
+### Open Information Extraction is used for extracting the RDD tripletes i.e., subject, object predicate.
 
 **Example Q&A**: 
 
@@ -86,7 +93,7 @@ explosion -> massive at-> Fukushima-Daiichi
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/conceptnetQA.JPG)
 
-###WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
+### WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
 
 **Example Q&A**:
 

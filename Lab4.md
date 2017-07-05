@@ -67,7 +67,7 @@ d.Use the Question Type(https://en.wikipedia.org/wiki/Interrogative_word).Sugges
 
 e.Q&A System
 
--> Open Information Extraction is used for extracting the RDD tripletes i.e., subject, object predicate.
+###Open Information Extraction is used for extracting the RDD tripletes i.e., subject, object predicate.
 
 **Example Q&A**: 
 
@@ -75,19 +75,27 @@ Barack Obama was born in Hawaii would create a triple (Barack Obama; was born in
 corresponding to the open domain relation was-born-in(Barack-Obama, Hawaii).
 So here for the question "Where is obama born?" would help us in fetching the answer as Hawaii.
 
- -> ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them.
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/OPENIE.JPG)
+
+### ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them.
 
 **Example Q&A**:
 
 There has been a massive explosion at the Fukushima-Daiichi nuclear power plant
 explosion -> massive at-> Fukushima-Daiichi
 
- ->  WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/conceptnetQA.JPG)
+
+###WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
 
 **Example Q&A**:
 
 WorNet output for "electric"
 Answer is: electrical exciting galvanic galvanising galvanizing tense
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/wordNet1.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/wordNetOutput.JPG)
 
 -> LDA -  latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.
 
@@ -131,4 +139,6 @@ trigger	0.02113170492854539
 
 live	0.020513145973900544
 
-**Q&A System**
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/Topics.JPG)
+
+

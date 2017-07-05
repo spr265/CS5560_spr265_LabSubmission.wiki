@@ -34,11 +34,24 @@ iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1a-output.JPG)
 
+**Using conceptNet5 for semantic**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/conceptNet5Output.JPG)
+
 **Extracting Synonyms  for "eathquake"**
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1c-output1.JPG)
 
 **Extracting Synonyms for "power"**
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1c-output2.JPG)
+
+**latent Dirichlet allocation (LDA) Generation**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1dLDA_1.JPG)
+
+**LDA topics generated are saved in text file**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab4/Documentation/1dLDA.JPG)
+
 
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 

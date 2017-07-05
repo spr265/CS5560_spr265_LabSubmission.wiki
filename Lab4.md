@@ -56,9 +56,26 @@ iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 
 **Compared Summary Points**
 1. LDA is used for topic discovery.
+
+**Data: Japan Earthquake was a tremendous damage.**
+
+**LDA : Earthqauke tremendous damage was.**
+
 2. With NLP the main content of the data is extracted.
+
+**LDA after NLP: Earthquake tremendous damage Japan.**
+
 3. Stop Word helps in removing the words lie "a, the, is...etc".
+
+**LDA after Stop Word: Earthquake tremendous damage.**
+
 4. With TF-IDF, we can extract the terme frequncy of the word with weight.
+
+**LDA after TF-IDF: Earthquake - 0.68
+
+tremendous - 0.68
+
+damage - 0.34
 
 ## TASK 2: Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
 

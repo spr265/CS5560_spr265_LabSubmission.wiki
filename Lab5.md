@@ -138,7 +138,10 @@ Conduct and compare the followingClassification Algorithms using different featu
 Report your insights on each of the task.
 ## TASK 2:Enhance your question answering system (from lab 4) using the classification/clustering techniques with your datasets (questions and answers) by following steps in task(1).
 
-**Simple question answer**
+**After collecting the question dataset from yahoo website "https://cogcomp.cs.illinois.edu/page/resource_view/89" .
+I am saving the answer in another text file. Using the kmeans clustering, I am fetching the answer.**
+
+**Simple question answer System**
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/qa1.JPG)
 
@@ -151,3 +154,9 @@ For a simple question from yahoo datset.
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/q1.JPG)
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/a1.JPG)
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/YahooAnswer.JPG)
+
+**Advantege of using yahoo questions dataset**
+
+1. It gives higher precission.
+2. Easy availability of huge data.
+3. Improved processing time.

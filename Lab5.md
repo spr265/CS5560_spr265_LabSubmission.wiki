@@ -66,11 +66,16 @@ Excluding NLP:
 Conduct and compare the followingClassification Algorithms using different feature vectors (FV1, FV2, FV3)
 
 ### 1)Random Forest 
-=> Random Forest offers consistent and marked improvements in accuracy.
-=> Particularly true for multiple class classification tasks
-=> Requires far more processing time
-=> At least an order of magnitude
-=> Computational burden increases with # of features.
+
+   => Random Forest offers consistent and marked improvements in accuracy.
+
+   => Particularly true for multiple class classification tasks
+
+   => Requires far more processing time
+
+   => At least an order of magnitude
+
+   => Computational burden increases with # of features.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/RandomForest/code.JPG)
 
@@ -103,14 +108,19 @@ Conduct and compare the followingClassification Algorithms using different featu
 
 ### 3)Decision Tree
 
-=> Non-Probabilstic partition the data into subsets that bet describe the variable.
-=> The deeper the tree, the better the model for the data.
-=> Watch out for overfitting: need to prune the tree.
-=> Can handle categorical or continuous feature.
-=> No need for input to be scaled or standardize.
-=> Requires a lot of data covering all possible.
+   => Non-Probabilstic partition the data into subsets that bet describe the variable.
 
-![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/DecisionTree/code.JPG)
+   => The deeper the tree, the better the model for the data.
+
+   => Watch out for overfitting: need to prune the tree.
+
+   => Can handle categorical or continuous feature.
+
+   => No need for input to be scaled or standardize.
+
+   => Requires a lot of data covering all possible.
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/DecisionTree/Code.JPG)
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/DecisionTree/result.JPG)
 

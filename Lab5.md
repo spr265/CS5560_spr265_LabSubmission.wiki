@@ -123,3 +123,20 @@ Conduct and compare the followingClassification Algorithms using different featu
 
 Report your insights on each of the task.
 ## TASK 2:Enhance your question answering system (from lab 4) using the classification/clustering techniques with your datasets (questions and answers) by following steps in task(1).
+
+**Simple question answer**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/qa1.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/qa2.JPG)
+
+**Yahoo DataSet**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/yahooDataTest.JPG)
+
+**Created a simple HTML page for enhanced yahoo question and answer system**
+
+For a simple question from yahoo datset.
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/q1.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/a1.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/YahooAnswer.JPG)

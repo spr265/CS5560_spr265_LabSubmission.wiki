@@ -160,3 +160,8 @@ For a simple question from yahoo datset.
 1. It gives higher precission.
 2. Easy availability of huge data.
 3. Improved processing time.
+
+**Cons of using Yahoo dataset**
+1. The dataset consists of questions, but the exact answer cannot be fetched.
+2. It is known fact that there is not particular answer for a question and there may be many answer for a single question. So the proccess is unable to fetch exact answer.
+3. Different answer are getting fetched for a particular cluster at different times.

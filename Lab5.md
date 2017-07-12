@@ -17,10 +17,10 @@ I am using the dataset of domain **NEWS**.
 5. **LDA gives the better result in topic detection than k-mean clustering**
 
 K-means Output:
-![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/tree/master/Lab5/Documentation/K-meanOutput.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/KMEANS/result.JPG)
 
 LDA Output:
-![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/tree/master/Lab5/Documentation/LDAOutput.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/LDAOutput.JPG)
 
 ### K-means
 c.Conduct and compare
@@ -61,7 +61,12 @@ Excluding NLP:
 
 Conduct and compare the followingClassification Algorithms using different feature vectors (FV1, FV2, FV3)
 
-1)Random Forest 
+### 1)Random Forest 
+=> Random Forest offers consistent and marked improvements in accuracy.
+=> Particularly true for multiple class classification tasks
+=> Requires far more processing time
+=> At least an order of magnitude
+=> Computational burden increases with # of features.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/RandomForest/code.JPG)
 
@@ -73,8 +78,14 @@ Conduct and compare the followingClassification Algorithms using different featu
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/RandomForest/tfidfwithoutnlp.JPG)
 
-2)Naïve Bayes
+### 2)Naïve Bayes
 
+    => Computes the probability of a data instance to be in a specific class.
+    => Assumes that each feature is independent from the others.
+    => Performance depends on the prdictive nature of the feature and non predictive features will affect the accuracy.
+    => Works well why low amount of training data.
+    => Does not work with categorical features.
+ 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/NaiveBAyes/code.JPG)
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/NaiveBAyes/result.JPG)
@@ -86,7 +97,14 @@ Conduct and compare the followingClassification Algorithms using different featu
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/NaiveBAyes/tfidfwithoutnlp.JPG)
 
 
-3)Decision Tree
+### 3)Decision Tree
+
+=> Non-Probabilstic partition the data into subsets that bet describe the variable.
+=> The deeper the tree, the better the model for the data.
+=> Watch out for overfitting: need to prune the tree.
+=> Can handle categorical or continuous feature.
+=> No need for input to be scaled or standardize.
+=> Requires a lot of data covering all possible.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/DecisionTree/code.JPG)
 
@@ -98,6 +116,10 @@ Conduct and compare the followingClassification Algorithms using different featu
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/DecisionTree/tfidfWithoutNLP.JPG)
 
+
+### Comparision of differnet classifications:
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/classificationCompariosn.JPG)
 
 Report your insights on each of the task.
 ## TASK 2:Enhance your question answering system (from lab 4) using the classification/clustering techniques with your datasets (questions and answers) by following steps in task(1).

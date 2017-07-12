@@ -8,6 +8,10 @@ I am using the dataset of domain **NEWS**.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/dataset.JPG)
 
+**Yahoo DataSet**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/yahooDataTest.JPG)
+
 **b.Conduct  and compare K-Means vs LDA**
 
 1. Both K-means and Latent Dirichlet Allocation (LDA) are unsupervised learning algorithms.
@@ -130,9 +134,6 @@ Report your insights on each of the task.
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/qa2.JPG)
 
-**Yahoo DataSet**
-
-![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab5/Documentation/yahooDataTest.JPG)
 
 **Created a simple HTML page for enhanced yahoo question and answer system**
 

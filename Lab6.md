@@ -56,12 +56,31 @@
 
 ## TASK 2: WIKIREF Dataset Ontology
 
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/dataset.JPG)
+
 ### Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+**Using OpenIE to generate TRIPLETS and analyze the data to generate "Classes","SubClasses", "Data Properties","Object Properties".
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiTriplets.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiOnt.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiOwl.JPG)
+
 ### Formulate 5 valid and informative queries and execute them. 
 ### Report the resultsVisualize ontologies and report .
 
-## TASK 3:  YAHOO Dataset Ontology
+## TASK 3:  YAHOO Dataset Ontology - Bussiness and Finance Spain
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahooDataset.JPG)
 
 ### Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+**The above yahoo dataset is mainly about the economy and impact of the gross and pay. So I am using OpenIE for triplets generation and to decide the classes and subclasses.**
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahooTriplets.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahooOWL.JPG)
+
 ### Formulate 5 valid and informative queries and execute them. 
 ### Report the resultsVisualize ontologies and report .

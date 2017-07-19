@@ -68,7 +68,20 @@
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiOwl.JPG)
 
 ### Formulate 5 valid and informative queries and execute them. 
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql1.JPG)
+
+!(https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql2.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql3.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql4.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql5.JPG)
+
 ### Report the resultsVisualize ontologies and report .
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/visualize.JPG)
 
 ## TASK 3:  YAHOO Dataset Ontology - Bussiness and Finance Spain
 
@@ -83,4 +96,17 @@
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahooOWL.JPG)
 
 ### Formulate 5 valid and informative queries and execute them. 
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/sql1.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/sql2.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/sql3.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/sql4.JPG)
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/sql5.JPG)
+
 ### Report the resultsVisualize ontologies and report .
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/yahoosql/visualize.JPG)

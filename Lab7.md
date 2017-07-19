@@ -1,7 +1,7 @@
 # LAB7
 Name : Sujitha Puthana
-Class id : 24
 
+Class id : 24
 
 ***
 

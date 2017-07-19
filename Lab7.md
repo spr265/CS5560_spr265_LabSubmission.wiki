@@ -9,6 +9,9 @@ Class id : 24
 
 **i.Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes**
 
+I choose **SPORTS** domain and the generated classes are:
+
+
 **ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)**
 
 **iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)**

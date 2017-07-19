@@ -1,4 +1,10 @@
 # LAB7
+Name : Sujitha Puthana
+Class id : 24
+
+
+***
+
 ## TASK 1 : Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner.
 
 **i.Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes**

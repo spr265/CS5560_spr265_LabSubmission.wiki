@@ -71,7 +71,7 @@
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql1.JPG)
 
-!(https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql2.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql2.JPG)
 
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab6/documentation/screenshots/MYDATASET/sujiSql/sql3.jpg)
 

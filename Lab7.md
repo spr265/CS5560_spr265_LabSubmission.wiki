@@ -16,8 +16,7 @@ I choose **SPORTS** domain and the generated classes are:
 **ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)**
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/ii/dataProperties.JPG)
 
-![]
-(https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/ii/objectProperties.JPG)
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/ii/objectProperties.JPG)
 
 **iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)**
 

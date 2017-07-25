@@ -122,6 +122,7 @@ Kmeans Clustering for the 3 categories I choose:
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/yahoodata/visualization.JPG)
 
 **Observation**
+
 -> Stanford dataset are providing better accuracy than Yahoo dataset.
 
 -> In my SQUAD Dataset i.e., construction gave me 70% accuracy(predicting for my queries).

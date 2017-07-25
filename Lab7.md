@@ -132,3 +132,5 @@ Kmeans Clustering for the 3 categories I choose:
 
 -> DL queries are simplied than spark SQL query.
 
+-> Visualization is more clear in webvowl compared to vowl protege plugin.
+

@@ -51,9 +51,13 @@ Kenny Dalglish's side featured five players born outside the UK: John Barnes (Ja
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/vi/visua1.JPG)
 
 **Observation**
+
 -> Compared to SQL queries, the DL query are more simplified. 
+
 -> The single program to extract the classes, individuls, triplets from our class defination is providing more accuracy.
+
 -> DL queries are fetching the result in the form of instances, where there are multiple answers are fetched.
+
 -> The accracy according to my dataset is just 50%.
 
 ## TASK 2: MY DATA ONTOLOGY
@@ -119,8 +123,12 @@ Kmeans Clustering for the 3 categories I choose:
 
 **Observation**
 -> Stanford dataset are providing better accuracy than Yahoo dataset.
+
 -> In my SQUAD Dataset i.e., construction gave me 70% accuracy(predicting for my queries).
+
 -> Yahoo dataset accuracy is 60%.
--> Machine learning on the yahoo dataset is very much time consuming and the dataset I took is all bussiness and finance domain and I have odserved that the Kmean for 17 documents is taken into a single cluster.
+
+-> Machine learning on the yahoo dataset is very much time consuming i.e., more than 14 minutes.
+
 -> DL queries are simplied than spark SQL query.
 

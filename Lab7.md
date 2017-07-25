@@ -47,8 +47,14 @@ Kenny Dalglish's side featured five players born outside the UK: John Barnes (Ja
 5. Who are the current squad from uk born?
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/v/q5.JPG)
 
-**vi.Visualize ontologies and report about your results/observations fromthe steps 1-5**
+**vi.Visualize ontologies and report about your results/observations from the steps 1-5**
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/inclass/vi/visua1.JPG)
+
+**Observation**
+-> Compared to SQL queries, the DL query are more simplified. 
+-> The single program to extract the classes, individuls, triplets from our class defination is providing more accuracy.
+-> DL queries are fetching the result in the form of instances, where there are multiple answers are fetched.
+-> The accracy according to my dataset is just 50%.
 
 ## TASK 2: MY DATA ONTOLOGY
 
@@ -101,5 +107,20 @@ Integrating the SQuAD dataset and Yahoo dataset.
 
 **iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)**
 
+Datasize of Yahoo dataset I am considering.
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/yahoodata/ml/datasize.JPG)
+
+Kmeans Clustering for the 3 categories I choose:
+
+![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/yahoodata/ml/outputKmean.JPG)
+
 **v.Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions**
 ![](https://github.com/sujithaPuthana/CS5560_SujithaPuthana_LabSubmission/blob/master/Lab7/documentation/screenshots/yahoodata/visualization.JPG)
+
+**Observation**
+-> Stanford dataset are providing better accuracy than Yahoo dataset.
+-> In my SQUAD Dataset i.e., construction gave me 70% accuracy(predicting for my queries).
+-> Yahoo dataset accuracy is 60%.
+-> Machine learning on the yahoo dataset is very much time consuming and the dataset I took is all bussiness and finance domain and I have odserved that the Kmean for 17 documents is taken into a single cluster.
+-> DL queries are simplied than spark SQL query.
+

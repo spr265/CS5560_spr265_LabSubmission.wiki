@@ -12,6 +12,8 @@ the data similar wordcount diagram as shown below)
 
 **FlatMap**:  ['The','dog','saw','John','in','the','park','The','little','bear','saw','the','fine','fat','trout','in','the','rocky','brook']
 
+
+
 **MapReduce**: 
 (park,1)
 (fine,1)
